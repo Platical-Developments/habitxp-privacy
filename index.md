@@ -1,8 +1,8 @@
-﻿---
+---
 title: HabitXP Privacy Policy
 ---
 
-# HabitXP â€” Privacy Policy
+# HabitXP — Privacy Policy
 
 **Effective date: 10 August 2026**
 **Version 1.0**
@@ -62,7 +62,7 @@ This information is held in the app's private storage, which the operating
 system isolates from other apps.
 
 **Deleting it.** All of it is erased when you delete HabitXP from your device, or
-immediately when you use **Settings â†’ Erase all progress**. Because we hold no
+immediately when you use **Settings → Erase all progress**. Because we hold no
 copy, deletion is permanent and irreversible. We cannot restore it.
 
 **Photos.** Photos captured in the app are copied into the app's own document
@@ -85,7 +85,7 @@ open the app, and when you make or restore a purchase, RevenueCat receives:
 
 - a **randomly generated identifier** for your installation of the app, created
   on your device and not derived from anything about you
-- your **subscription status and purchase history** for this app â€” which product,
+- your **subscription status and purchase history** for this app — which product,
   whether a trial is running, renewal and expiry dates
 - **basic technical information**: device model, operating system version, app
   version, and the country of your App Store storefront
@@ -135,7 +135,7 @@ social login, no share-to-social features and no third-party trackers.
 ## 6. Permissions the app requests
 
 **Camera.** Requested only when you choose to attach a photo to a habit. Photos
-remain on your device. If you decline, every habit can still be completed â€” the
+remain on your device. If you decline, every habit can still be completed — the
 photo is a journal entry, never a requirement.
 
 **Notifications.** Requested only if you opt in to the daily reminder or the
@@ -151,9 +151,9 @@ declining either leaves the rest of the app fully usable.
 
 Where we process personal data, we rely on:
 
-- **Performance of a contract** (UK GDPR Article 6(1)(b)) â€” processing your
+- **Performance of a contract** (UK GDPR Article 6(1)(b)) — processing your
   subscription status so that we can provide the paid features you have bought.
-- **Legitimate interests** (Article 6(1)(f)) â€” maintaining a record of purchases
+- **Legitimate interests** (Article 6(1)(f)) — maintaining a record of purchases
   so that subscriptions can be restored and disputes resolved. We consider this
   proportionate because the data is minimal, pseudonymous, and used for no other
   purpose.
@@ -178,14 +178,14 @@ from your purchase.
 
 ## 9. How long data is kept
 
-**On your device** â€” until you delete it, or delete the app.
+**On your device** — until you delete it, or delete the app.
 
-**RevenueCat** â€” subscription and purchase records are retained for as long as
+**RevenueCat** — subscription and purchase records are retained for as long as
 the app uses RevenueCat, and thereafter for as long as needed to meet legal,
 accounting and tax obligations. In the UK, financial records are generally
 required to be kept for six years.
 
-**Apple** â€” retention of transaction records is determined by Apple.
+**Apple** — retention of transaction records is determined by Apple.
 
 ---
 
@@ -224,11 +224,11 @@ Under UK GDPR you have the right to:
 - **rectify** inaccurate data
 - **erase** your data ("right to be forgotten")
 - **restrict** or **object to** our processing
-- **data portability** â€” receive your data in a machine-readable format
+- **data portability** — receive your data in a machine-readable format
 - **withdraw consent**, where processing is based on consent
 
 In practice we hold almost nothing. Your habit data never reaches us, so there is
-nothing for us to send, correct or delete â€” deleting the app removes it in full.
+nothing for us to send, correct or delete — deleting the app removes it in full.
 For the pseudonymous subscription records held by RevenueCat, email
 **tpbshelley@gmail.com** and we will action your request.
 
@@ -254,8 +254,8 @@ will not be discriminated against for exercising any right. Contact
 
 ### 12.3 Other US states
 
-Residents of states with comparable privacy laws â€” including Virginia, Colorado,
-Connecticut, Utah and Texas â€” have equivalent rights of access, correction,
+Residents of states with comparable privacy laws — including Virginia, Colorado,
+Connecticut, Utah and Texas — have equivalent rights of access, correction,
 deletion and portability, and may exercise them at the same address.
 
 ---
@@ -290,4 +290,3 @@ Questions, requests or complaints:
 **tpbshelley@gmail.com**
 
 Tim Shelley, United Kingdom
-
