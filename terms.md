@@ -12,8 +12,8 @@ permalink: /terms/
 
 ## 1. Who these terms are with
 
-HabitXP ("the app") is published by **Tim Shelley**, a sole trader based in the
-United Kingdom, trading as Platical Games ("we", "us", "our").
+HabitXP ("the app") is published by **Tim Shelley**, an individual based in the
+United Kingdom, publishing under the name Platical Games ("we", "us", "our").
 
 These terms are a contract between **you and us**. They are **not** a contract
 with Apple. Apple is not responsible for HabitXP or for its content, and Apple is
@@ -364,4 +364,4 @@ transfer ours if the app changes hands, and we will tell you if that happens.
 
 **tpbshelley@gmail.com**
 
-Tim Shelley, United Kingdom, trading as Platical Games.
+Tim Shelley, United Kingdom, publishing under the name Platical Games.
