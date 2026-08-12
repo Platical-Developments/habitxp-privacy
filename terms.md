@@ -209,7 +209,8 @@ Subject to 12.1, we are not liable to you for:
 - **loss of data**, including habits, completions, streaks, XP, character or
   photographs, however caused — see section 7
 - loss of profit, revenue, business, opportunity, anticipated savings or goodwill
-- any indirect or consequential loss
+- any indirect, incidental, special, punitive, exemplary or consequential loss or
+  damage, of any kind, however caused
 - any outcome of a habit you chose to track, or of any activity you undertook
   while using the app — see section 9
 - the acts or omissions of Apple, of your device manufacturer, or of your
