@@ -5,7 +5,7 @@ permalink: /terms/
 
 # HabitXP — Terms of Use
 
-**Effective date: 12 August 2026**
+**Effective date: 13 August 2026**
 **Version 1.0**
 
 ---
@@ -239,6 +239,27 @@ If you have never paid for HabitXP, our total liability is limited to £50.
 If you use HabitXP for any commercial or business purpose, you do so entirely at
 your own risk, and we have no liability to you for loss of profit, loss of
 business, business interruption or loss of business opportunity.
+
+### 12.5 Your indemnity to us
+
+You agree to indemnify us against any claim brought against us by a third party,
+and any reasonable costs and losses we incur as a result, where that claim arises
+from:
+
+- your breach of section 4 (what you may not do)
+- your use of HabitXP for an unlawful purpose, or to store unlawful content
+- your infringement of the intellectual property or other rights of another
+  person
+
+This is deliberately narrow. It applies **only** to claims brought by someone
+other than you, and **only** to the extent the claim is caused by your own act or
+omission. It does not apply to anything arising from something we have done, it
+does not cover our own negligence, and it does not affect your rights under
+section 13.
+
+If a claim covered by this section is made, we will tell you about it promptly,
+will not settle it without consulting you first, and will take reasonable steps
+to keep the costs down.
 
 ---
 
