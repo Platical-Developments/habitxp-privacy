@@ -4,8 +4,8 @@ title: HabitXP Privacy Policy
 
 # HabitXP — Privacy Policy
 
-**Effective date: 10 August 2026**
-**Version 1.0**
+**Effective date: 14 August 2026**
+**Version 1.1**
 
 ---
 
@@ -20,12 +20,20 @@ personal data described in this policy.
 
 **Contact: tpbshelley@gmail.com**
 
-This policy applies to the HabitXP mobile application and to nothing else. It
-does not cover any website, or any third-party service you reach from the app.
+This policy applies to the HabitXP mobile application and to the HabitXP
+waitlist page. It does not cover any other website, or any third-party service
+you reach from either of them.
+
+The two are entirely separate. **Sections 2 to 16 describe the app**, which
+collects no personal data at all. **Section 17 describes the waitlist**, which
+collects an email address because you typed one in.
 
 ---
 
 ## 2. Summary
+
+**This section is about the app.** If you joined the waitlist on our website,
+that is section 17.
 
 HabitXP has no user accounts, no sign-up, no login and no server of its own.
 
@@ -33,14 +41,19 @@ Your habits, completions, streaks, XP, character and photos are stored **only on
 your device**. We cannot see them. We could not retrieve them for you if you
 asked, and we could not disclose them if we were compelled to.
 
-We do not collect your name, email address, phone number, location, contacts,
-photos library, health data, or any advertising identifier.
+The app does not collect your name, email address, phone number, location,
+contacts, photos library, health data, or any advertising identifier.
 
 There are **no adverts, no analytics, no tracking and no profiling** of any kind.
 
 The only personal data that leaves your device is what is strictly necessary to
 make a subscription work, and only if you choose to subscribe. That is described
 in full in section 4.
+
+**The waitlist is the one exception, and it is not part of the app.** If you
+entered your email address on our waitlist page, we hold that address until you
+unsubscribe. Section 17 sets out exactly what happens to it. Nothing on that
+page is connected to the app, and installing HabitXP never adds you to it.
 
 ---
 
@@ -128,7 +141,9 @@ social login, no share-to-social features and no third-party trackers.
   produces legal or similarly significant effects.
 - We do not send push notifications from a server. Every reminder is scheduled
   locally on your device; no push token is ever generated or transmitted.
-- We do not use cookies or similar technologies. HabitXP is not a web app.
+- The app uses no cookies or similar technologies. HabitXP is not a web app.
+  Our waitlist page is a web page, but it sets no cookies of its own and carries
+  no analytics — see section 17.
 
 ---
 
@@ -157,9 +172,13 @@ Where we process personal data, we rely on:
   so that subscriptions can be restored and disputes resolved. We consider this
   proportionate because the data is minimal, pseudonymous, and used for no other
   purpose.
+- **Consent** (Article 6(1)(a)) — sending you the launch announcement, if you
+  joined the waitlist. This applies only to the waitlist. You gave that consent
+  by entering your address and then confirming it from your inbox, and you can
+  withdraw it at any time by unsubscribing, with no effect on anything else.
 
-We do not rely on consent for any of the above, and we do not process any
-special category data.
+We rely on consent for the waitlist and for nothing else, and we do not process
+any special category data.
 
 ---
 
@@ -174,6 +193,13 @@ Transfer Addendum.
 Apple operates globally and its own privacy policy governs any transfer arising
 from your purchase.
 
+**MailerLite**, which runs the waitlist, is contracted through MailerLite
+Limited, an Irish registered company, and states that its data storage centre is
+within the European Union. Transfers from the United Kingdom to the EEA are
+covered by the UK's adequacy regulations, so no additional safeguard is required
+for them. Where MailerLite's US entity is involved, it is certified under the
+EU–US Data Privacy Framework.
+
 ---
 
 ## 9. How long data is kept
@@ -186,6 +212,12 @@ accounting and tax obligations. In the UK, financial records are generally
 required to be kept for six years.
 
 **Apple** — retention of transaction records is determined by Apple.
+
+**The waitlist** — your address is kept until you unsubscribe, or until the
+waitlist has served its purpose and is closed, whichever comes first. When it
+closes, the list is deleted. Unsubscribing removes you immediately; we keep only
+the fact that the address opted out, which exists solely to make sure you are
+never added again by mistake.
 
 ---
 
@@ -208,6 +240,10 @@ guarantee absolute security.
 HabitXP is not directed at children under 13, and we do not knowingly collect
 personal data from them. As the app collects no personal information from any
 user, there is nothing held either way.
+
+The waitlist is not intended for children under 13 either, and we ask that they
+do not sign up. If a child's address reaches the list, tell us and we will
+delete it.
 
 If you believe a child has provided personal data to us, contact
 **tpbshelley@gmail.com** and we will act on it.
@@ -290,3 +326,82 @@ Questions, requests or complaints:
 **tpbshelley@gmail.com**
 
 Tim Shelley, United Kingdom
+
+---
+
+## 17. The waitlist
+
+Everything above concerns the app. This section concerns our waitlist page,
+which is a website, and it is the only part of HabitXP that asks you for
+anything about yourself.
+
+**It has nothing to do with the app.** Installing HabitXP does not add you to
+the waitlist, the app cannot see the list, and joining the list tells us nothing
+about your habits. The two never meet.
+
+### 17.1 What we collect, and when
+
+Only if you type your address into the form and then confirm it:
+
+| Data | Why |
+| --- | --- |
+| Your email address | So we can tell you the app has launched |
+| The date and time you signed up and confirmed | Our record that you agreed |
+| The IP address you signed up from | Part of the same record |
+
+The last two are not something we go looking for. They are captured
+automatically as proof of consent, which is what makes the list lawful, and they
+are used for nothing else.
+
+We ask for **no name**, and there is nowhere to give one.
+
+### 17.2 Confirmed opt-in
+
+Signing up does not add you. It sends you an email with a link, and you are
+added only when you click it. If you never click, the address is discarded.
+
+This means a list of people who each actively chose to be on it, and it means a
+mistyped address cannot drag a stranger onto it.
+
+### 17.3 What we do with it
+
+We will send you **one email, when HabitXP launches**. That is the whole
+purpose. If we ever want to send anything else, we will say so first.
+
+We do not sell the list, rent it, share it, or pass it to anyone for their own
+purposes. It goes nowhere.
+
+### 17.4 Tracking
+
+**We have switched off open tracking.** Most email tools embed an invisible
+image to detect when a message is opened; ours does not, so we cannot tell
+whether you read anything we send. MailerLite still records standard delivery
+information — whether an email was delivered, bounced, or unsubscribed — because
+sending email is not possible without it.
+
+The waitlist page itself sets no cookies of its own, carries no analytics, and
+runs no advertising or tracking scripts. The form is provided by MailerLite and
+loads their script in order to work.
+
+### 17.5 Who processes it
+
+**MailerLite** stores and sends the list on our behalf, as our processor. For
+customers in the UK and EEA the contracting entity is **MailerLite Limited**, an
+Irish registered company, and MailerLite states that its data storage centre is
+within the European Union. See section 8 for transfers.
+
+MailerLite's privacy policy: https://www.mailerlite.com/legal/privacy-policy
+
+### 17.6 Your rights over it
+
+Consent is the lawful basis (section 7), which gives you an unconditional right
+to change your mind.
+
+- **Unsubscribe** using the link at the bottom of any email we send. It works
+  immediately and needs no explanation.
+- **Ask us to delete you** at **tpbshelley@gmail.com** and we will remove you
+  from the list entirely.
+- You keep every other right in section 12, including access and portability.
+
+Leaving the waitlist has no effect on the app, on a subscription, or on anything
+else. There is no penalty of any kind.
