@@ -90,12 +90,12 @@ next.
 
 ## Report a bug or ask for a feature
 
-Same address: **[tpbshelley@gmail.com](mailto:tpbshelley@gmail.com)**
+Same address as above.
 
 For a bug, the most useful things to include are what you tapped, what you
 expected, what happened instead, and your iPhone model and iOS version.
 
 ---
 
-*HabitXP is published by Tim Shelley, United Kingdom, under the name Platical
-Games.*
+*HabitXP is published under the name Platical Games, in the United Kingdom. Full
+publisher details are in the [privacy policy](/habitxp-privacy/).*

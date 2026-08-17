@@ -320,8 +320,8 @@ Store, and they apply in addition to everything above.
    will have the right — and is deemed to have accepted the right — to enforce
    these terms against you as a third-party beneficiary of them.
 
-Any questions, complaints or claims about HabitXP should be sent to
-**tpbshelley@gmail.com**.
+Any questions, complaints or claims about HabitXP should be sent to the contact
+address in section 1.
 
 ---
 
@@ -361,8 +361,8 @@ bring proceedings in your own courts. If you are a consumer resident in the EEA,
 nothing here deprives you of the protection of the mandatory laws of your country
 of residence, and you may bring proceedings there.
 
-We would much rather sort a problem out directly than through a court. Email
-**tpbshelley@gmail.com** first — it reaches the person who wrote the app.
+We would much rather sort a problem out directly than through a court. Write to
+the address in section 1 first — it reaches the person who wrote the app.
 
 ---
 
@@ -384,6 +384,4 @@ transfer ours if the app changes hands, and we will tell you if that happens.
 
 ## 19. Contact
 
-**tpbshelley@gmail.com**
-
-Tim Shelley, United Kingdom, publishing under the name Platical Games.
+Use the contact address given in section 1.

@@ -245,8 +245,8 @@ The waitlist is not intended for children under 13 either, and we ask that they
 do not sign up. If a child's address reaches the list, tell us and we will
 delete it.
 
-If you believe a child has provided personal data to us, contact
-**tpbshelley@gmail.com** and we will act on it.
+If you believe a child has provided personal data to us, contact us at the
+address in section 1 and we will act on it.
 
 ---
 
@@ -265,8 +265,8 @@ Under UK GDPR you have the right to:
 
 In practice we hold almost nothing. Your habit data never reaches us, so there is
 nothing for us to send, correct or delete — deleting the app removes it in full.
-For the pseudonymous subscription records held by RevenueCat, email
-**tpbshelley@gmail.com** and we will action your request.
+For the pseudonymous subscription records held by RevenueCat, write to the
+address in section 1 and we will action your request.
 
 You also have the right to lodge a complaint with the UK's supervisory authority,
 the **Information Commissioner's Office**, at https://ico.org.uk or on
@@ -285,8 +285,8 @@ knowingly sell the personal information of minors under 16.
 
 You have the right to know, delete, correct and opt out. As we do not sell or
 share, no "Do Not Sell or Share My Personal Information" link is required. You
-will not be discriminated against for exercising any right. Contact
-**tpbshelley@gmail.com**.
+will not be discriminated against for exercising any right. Contact us at the
+address in section 1.
 
 ### 12.3 Other US states
 
@@ -323,9 +323,7 @@ App Store release notes.
 
 Questions, requests or complaints:
 
-**tpbshelley@gmail.com**
-
-Tim Shelley, United Kingdom
+Use the contact address given in section 1.
 
 ---
 
@@ -399,7 +397,7 @@ to change your mind.
 
 - **Unsubscribe** using the link at the bottom of any email we send. It works
   immediately and needs no explanation.
-- **Ask us to delete you** at **tpbshelley@gmail.com** and we will remove you
+- **Ask us to delete you** using the address in section 1 and we will remove you
   from the list entirely.
 - You keep every other right in section 12, including access and portability.
 
