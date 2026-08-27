@@ -4,8 +4,8 @@ title: HabitXP Privacy Policy
 
 # HabitXP — Privacy Policy
 
-**Effective date: 14 August 2026**
-**Version 1.1**
+**Effective date: 26 August 2026**
+**Version 1.2**
 
 ---
 
@@ -25,8 +25,9 @@ waitlist page. It does not cover any other website, or any third-party service
 you reach from either of them.
 
 The two are entirely separate. **Sections 2 to 16 describe the app**, which
-collects no personal data at all. **Section 17 describes the waitlist**, which
-collects an email address because you typed one in.
+collects nothing about you unless you subscribe, or unless you switch on the
+optional diagnostics described in section 4.3. **Section 17 describes the
+waitlist**, which collects an email address because you typed one in.
 
 ---
 
@@ -44,11 +45,20 @@ asked, and we could not disclose them if we were compelled to.
 The app does not collect your name, email address, phone number, location,
 contacts, photos library, health data, or any advertising identifier.
 
-There are **no adverts, no analytics, no tracking and no profiling** of any kind.
+There are **no adverts and no tracking** of any kind, and nothing about you is
+ever sold or shared for advertising.
 
-The only personal data that leaves your device is what is strictly necessary to
-make a subscription work, and only if you choose to subscribe. That is described
-in full in section 4.
+The app does include **optional crash reporting and product analytics**. They are
+**off unless you switch them on.** We ask once, plainly, after onboarding, and
+"No thanks" is a real answer that costs you nothing — every feature works
+identically either way, and you can change your mind at any time with
+**Settings → Data → Help improve HabitXP**. Even with them on, they are
+incapable of receiving your habits:
+section 4.3 explains what they can and cannot see, and why.
+
+The only other personal data that leaves your device is what is strictly
+necessary to make a subscription work, and only if you choose to subscribe. That
+is described in full in section 4.
 
 **The waitlist is the one exception, and it is not part of the app.** If you
 entered your email address on our waitlist page, we hold that address until you
@@ -123,10 +133,52 @@ retrieve or delete it.
 You can control this in iOS by opening **Settings**, tapping your name at the
 top, then **iCloud**.
 
-### 4.3 Nothing else
+### 4.3 Diagnostics and analytics (only if you switch them on)
 
-HabitXP contains no analytics SDK, no advertising SDK, no crash reporting, no
-social login, no share-to-social features and no third-party trackers.
+HabitXP includes two optional services. **Neither collects anything, and neither
+is contacted at all, unless you have said yes.** We ask once, after onboarding,
+with both buttons the same size, and the answer is stored on your device. You can
+change it whenever you like with **Settings → Data → Help improve HabitXP**, and
+turning it off stops collection immediately.
+
+**PostHog** — product analytics, so we can tell whether the app is working: how
+many people finish setting up, how many come back, where the paywall loses
+people. If you consent, PostHog receives:
+
+- a **short, fixed list of event names** — that a step of onboarding was seen,
+  that a habit was created or completed, that the paywall was shown, chosen,
+  bought or dismissed
+- **numbers and fixed labels only** alongside those events — which numbered step,
+  how many habits you have in total, how long your streak is, which of two plans,
+  and which of three places the paywall was opened from
+- **which screen was viewed**, from a fixed list of eight screen names
+- a **randomly generated identifier** for your installation, and standard app
+  open/close events
+
+**PostHog cannot receive your habits, and this is enforced in the code rather
+than promised.** The events the app is able to send carry no free-form text of
+any kind — every value is a number or one of a fixed set of labels — so a habit
+called anything at all is not merely withheld, it is impossible to transmit. We
+have also switched off session replay and autocapture, the two features that
+would otherwise record the screen, and disabled PostHog's location lookup.
+
+**Sentry** — crash reporting, so a crash can be found and fixed. If you consent,
+Sentry receives **the type of error and the stack trace**: the lines of our own
+code that were running when it failed. Everything else is stripped before it
+leaves your device — the error's own message text, device and user context,
+network details, and the trail of what you were doing beforehand are all removed,
+and performance tracing is off entirely.
+
+Neither service receives your name, email address, location or advertising
+identifier, because the app never has them.
+
+PostHog's privacy policy: https://posthog.com/privacy
+Sentry's privacy policy: https://sentry.io/privacy/
+
+### 4.4 Nothing else
+
+HabitXP contains no advertising SDK, no social login, no share-to-social
+features, and no third-party trackers of any kind.
 
 ---
 
@@ -137,8 +189,13 @@ social login, no share-to-social features and no third-party trackers.
 - We do not use the Advertising Identifier (IDFA) and do not present the App
   Tracking Transparency prompt, because we do not track you across apps or
   websites.
-- We do not build profiles, and we carry out no automated decision-making that
-  produces legal or similarly significant effects.
+- We do not build profiles of you as a person, and we carry out no automated
+  decision-making that produces legal or similarly significant effects. If you
+  switch on the analytics in section 4.3, the events it records are grouped under
+  a random installation identifier so that "how many people finished onboarding"
+  can be counted at all. That grouping is never linked to your name, email
+  address or any other identifier, because the app does not hold one, and it is
+  never used to make a decision about you or to change what you are shown.
 - We do not send push notifications from a server. Every reminder is scheduled
   locally on your device; no push token is ever generated or transmitted.
 - The app uses no cookies or similar technologies. HabitXP is not a web app.
@@ -172,13 +229,23 @@ Where we process personal data, we rely on:
   so that subscriptions can be restored and disputes resolved. We consider this
   proportionate because the data is minimal, pseudonymous, and used for no other
   purpose.
-- **Consent** (Article 6(1)(a)) — sending you the launch announcement, if you
-  joined the waitlist. This applies only to the waitlist. You gave that consent
-  by entering your address and then confirming it from your inbox, and you can
-  withdraw it at any time by unsubscribing, with no effect on anything else.
+- **Consent** (Article 6(1)(a)) — the optional diagnostics and analytics in
+  section 4.3, and sending you the launch announcement if you joined the
+  waitlist. These are two separate consents and neither implies the other.
 
-We rely on consent for the waitlist and for nothing else, and we do not process
-any special category data.
+  For the diagnostics, you gave consent on the prompt shown after onboarding, and
+  you can withdraw it at any time with **Settings → Data → Help improve
+  HabitXP**. Nothing is collected before you answer, and withdrawing stops
+  collection immediately.
+
+  For the waitlist, you gave consent by entering your address and then confirming
+  it from your inbox, and you can withdraw it at any time by unsubscribing.
+
+  Withdrawing either has no effect on anything else, and the app is fully
+  functional without both.
+
+We rely on consent for those two things and for nothing else, and we do not
+process any special category data.
 
 ---
 
@@ -192,6 +259,20 @@ Transfer Addendum.
 
 Apple operates globally and its own privacy policy governs any transfer arising
 from your purchase.
+
+**PostHog** is configured to use its **European region**, so if you switch on the
+analytics in section 4.3, those events are sent to and stored on infrastructure
+within the European Union. Transfers from the United Kingdom to the EEA are
+covered by the UK's adequacy regulations. PostHog, Inc. is a United States
+company, and where it is involved as a processor that transfer is covered by its
+data processing agreement incorporating the Standard Contractual Clauses and the
+UK International Data Transfer Addendum.
+
+**Sentry** is operated by Functional Software, Inc., based in the United States.
+Where crash diagnostics are transferred outside the United Kingdom or European
+Economic Area, that transfer is covered by Sentry's data processing addendum,
+which likewise incorporates the Standard Contractual Clauses and the UK
+International Data Transfer Addendum.
 
 **MailerLite**, which runs the waitlist, is contracted through MailerLite
 Limited, an Irish registered company, and states that its data storage centre is
@@ -213,6 +294,13 @@ required to be kept for six years.
 
 **Apple** — retention of transaction records is determined by Apple.
 
+**Diagnostics and analytics** — only if you switched them on. Crash reports are
+kept by Sentry for 90 days and then deleted. Analytics events are kept by PostHog
+for as long as they remain useful for understanding how the app is used, and are
+deleted when they are not. Withdrawing consent stops any further collection at
+once; to have what was already collected deleted, write to the address in
+section 1 and we will action it.
+
 **The waitlist** — your address is kept until you unsubscribe, or until the
 waitlist has served its purpose and is closed, whichever comes first. When it
 closes, the list is deleted. Unsubscribing removes you immediately; we keep only
@@ -224,8 +312,9 @@ never added again by mistake.
 ## 10. Security
 
 Data on your device is protected by the operating system's app sandbox and, where
-you have a passcode set, by the device's own encryption. Data transmitted to
-RevenueCat is sent over encrypted connections (HTTPS/TLS).
+you have a passcode set, by the device's own encryption. Everything the app
+transmits — to RevenueCat, and to the diagnostics services in section 4.3 if you
+have switched them on — is sent over encrypted connections (HTTPS/TLS).
 
 We hold no database of users, which removes the single largest source of risk: we
 cannot suffer a breach of data we never receive.
@@ -238,8 +327,10 @@ guarantee absolute security.
 ## 11. Children
 
 HabitXP is not directed at children under 13, and we do not knowingly collect
-personal data from them. As the app collects no personal information from any
-user, there is nothing held either way.
+personal data from them. The app asks no user for their name, address or any
+other identifying detail, so in the ordinary case there is nothing held either
+way. The optional diagnostics in section 4.3 are off unless switched on, carry no
+identifying information, and can be switched off again at any time.
 
 The waitlist is not intended for children under 13 either, and we ask that they
 do not sign up. If a child's address reaches the list, tell us and we will
@@ -263,10 +354,11 @@ Under UK GDPR you have the right to:
 - **data portability** — receive your data in a machine-readable format
 - **withdraw consent**, where processing is based on consent
 
-In practice we hold almost nothing. Your habit data never reaches us, so there is
-nothing for us to send, correct or delete — deleting the app removes it in full.
-For the pseudonymous subscription records held by RevenueCat, write to the
-address in section 1 and we will action your request.
+In practice we hold almost nothing. Your habit data never reaches us under any
+circumstances, so there is nothing for us to send, correct or delete — deleting
+the app removes it in full. For the pseudonymous subscription records held by
+RevenueCat, and for any diagnostics collected under section 4.3 if you switched
+them on, write to the address in section 1 and we will action your request.
 
 You also have the right to lodge a complaint with the UK's supervisory authority,
 the **Information Commissioner's Office**, at https://ico.org.uk or on
@@ -277,7 +369,10 @@ the **Information Commissioner's Office**, at https://ico.org.uk or on
 Under the CCPA/CPRA, in the past twelve months we have collected the categories
 "identifiers" (a randomly generated app installation identifier) and "commercial
 information" (subscription and purchase history), both for the business purpose
-of providing the app's paid features.
+of providing the app's paid features. If you switched on the optional diagnostics
+in section 4.3, we have also collected "internet or other electronic network
+activity information" — which screens were opened and which of a fixed list of
+events occurred — for the business purpose of maintaining and improving the app.
 
 We have **not sold** and have **not shared** personal information for
 cross-context behavioural advertising, and we do not do so now. We do not
@@ -304,6 +399,19 @@ behaviour for a Do Not Track signal to change.
 ---
 
 ## 14. Third-party services
+
+These are every outside company involved, and the only ones:
+
+| Service | What it is for | When it is involved |
+| --- | --- | --- |
+| **Apple** | Selling and billing the subscription | Only if you subscribe |
+| **RevenueCat** | Keeping track of subscription state (section 4.1) | Only if you subscribe |
+| **PostHog** | Product analytics (section 4.3) | Only if you switch it on |
+| **Sentry** | Crash reporting (section 4.3) | Only if you switch it on |
+| **MailerLite** | Running the waitlist (section 17) | Only if you joined the waitlist |
+
+Apple is the seller of the subscription. The other four act as our **processors**:
+they handle data on our instructions and for no purpose of their own.
 
 The app links to Apple's subscription management page so you can cancel. Once you
 leave HabitXP, the privacy policy of that destination applies, not this one.
